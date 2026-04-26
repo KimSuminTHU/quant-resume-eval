@@ -115,17 +115,32 @@ Target state for every resume: each bullet is either **1-line at 0.85–1.00** o
 
 Look for:
 
+**Content red flags:**
 - [ ] Vague labels: "Research", "Analysis", "Programming", "Machine Learning"
 - [ ] Passive voice: "Responsible for...", "Helped with...", "Worked on..."
 - [ ] Jargon masking lack of substance
 - [ ] Unquantified claims: "improved significantly", "large datasets"
 - [ ] Tool shopping list (all languages/frameworks with no outcomes)
-- [ ] Weak GitHub link (no README or private repos)
 - [ ] Excessive coursework listing
-- [ ] Weak GPA (below 3.5 on 4.0 scale) shown prominently
-- [ ] Summary / Objective statement (US quant resumes don't use these)
-- [ ] Common clubs / volunteer work dominating the upper third
-- [ ] Photo, age, marital status (US-inappropriate personal info)
+- [ ] Generic clubs / volunteer work dominating the upper third (ACM meetings, data science club attendance — keep only if leadership role with measurable outcome)
+- [ ] Non-relevant past jobs (e.g., lifeguard from 3 years ago) unless candidate has zero experience — see Step 10
+- [ ] High-school info that is **not** exceptional. Keep only: SAT 1450+/2350+, USAMO/Putnam/IMO/IOI/ISEF placement, NCAA athlete, full-ride merit scholarship, prestigious magnet school (Exeter / Harker / TJHSST etc.)
+- [ ] Summary / Objective statement (US quant resumes do not use these — wastes top real estate)
+- [ ] Volunteering negative info (e.g., "GPA 2.8" — better to omit than to state)
+
+**Header / hygiene red flags:**
+- [ ] Mailing address listed (creates relocation bias against you, and is privacy-leaky)
+- [ ] Foreign / non-local phone number when targeting US roles (creates "candidate is overseas" bias — local Google Voice number is a cheap fix)
+- [ ] Unprofessional email domain — Yahoo, Hotmail, AOL, school alias that looks juvenile (e.g., `cooldude2003@…`). Use `firstname.lastname@gmail.com` or your `.edu` address
+- [ ] Photo, age, marital status, nationality (US/global-inappropriate personal info)
+- [ ] Missing LinkedIn link
+- [ ] Missing GitHub link (especially for quant dev / systematic roles)
+- [ ] Resume saved as `.docx` instead of `.pdf` (formatting breaks across viewers)
+- [ ] File named `Resume.pdf` instead of `FirstName_LastName_CompanyName_Resume.pdf` — signals mass-applying
+
+**GPA-specific:**
+- [ ] GPA shown but below the implicit cutoff for the target firm (HF/prop typically ~3.7+ on 4.0). If your number does not help you, **omit it**. Recruiters interpret "no GPA" as ambiguous; "GPA 3.2 at non-target school" as a negative signal.
+- [ ] GPA shown without context when the absolute number is misleading (e.g., Tsinghua 3.5 = top 30%, but a US reader sees "3.5" and applies US grade inflation). Add `(Top 30% of major)` or `Major GPA: 3.7/4.0` to disambiguate.
 
 Report every match with line reference.
 
@@ -171,7 +186,58 @@ Tier every number in the resume:
 
 If only Weak-tier numbers appear, request specific numbers from the user.
 
-### Step 9 — Action Plan output
+### Step 9 — Tailoring check (job/firm-specific customization)
+
+A generic resume is a weak resume. The same content reweighted for the target firm consistently outperforms.
+
+Check:
+
+- [ ] **Project ordering**: Is the most relevant project for the target role at the top of its section? (e.g., for a market-making seat, microstructure project should lead PROJECTS — not a deep-learning factor model.)
+- [ ] **Bullet emphasis per section**: Do the bullets under each role highlight skills the target firm actually values? (HF systematic equities cares about IC / Sharpe / OOS discipline; prop cares about latency / C++ / order book features; bank strats cares about pricing / PDE / production delivery.)
+- [ ] **Filename**: Saved as `FirstName_LastName_CompanyName_Resume.pdf` — not `Resume.pdf` or `Resume_v3_final.pdf`. Recruiters notice; it signals you tailor.
+- [ ] **Borderline experience**: A non-quant past job (social media intern, RA at non-finance lab) should be kept ONLY if it maps to the target. A social media role is irrelevant for a market-making seat but relevant for a Facebook ads-data role. Apply this filter per application.
+- [ ] **Citizenship / work authorization**: For US-government-adjacent firms (defense quant, Two Sigma government work, certain bank desks), one line `U.S. Citizen` or `Authorized to work in the US` near the header removes a recruiter-side filter step.
+
+If the resume is being reviewed for a *specific* target firm, list which bullets to reorder/cut/add for that target.
+
+### Step 10 — Acronym & jargon spell-out (recruiter readability)
+
+The first gatekeeper is a **non-technical recruiter**. The technical interviewer reads later. Optimize the resume for the recruiter scan.
+
+Check every bullet for first-time acronyms:
+
+| Quant acronym | First-time spell-out |
+|---|---|
+| OFI | order-flow imbalance (OFI) |
+| IC / ICIR | rank correlation (IC) — usually OK without spell-out for quant recruiters; spell out for non-quant |
+| MDD | maximum drawdown (MDD) |
+| Calmar | Calmar ratio (CAGR / MDD) — usually OK |
+| TAQ | Trades-and-Quotes (TAQ) |
+| PIT | point-in-time (PIT) — usually OK for quant audience |
+| TSDB | time-series database (TSDB) |
+| MCP | Model Context Protocol (MCP) — newer term, spell out |
+| LSTM / GRU / MLP | usually OK for ML-aware recruiters |
+
+**Rule of thumb:** Spell out the first occurrence in parentheses if the acronym is (a) project-specific, (b) newer than ~2020, or (c) outside the most common quant vocabulary. Subsequent uses can drop the expansion.
+
+**Project-name principle:** A project called *"Continuous Deep Q-Learning with Model-Based Acceleration"* communicates nothing in 10 seconds. *"Reinforcement-Learning Bot Beating Atari Pong"* lands instantly with the same depth. Pick the version a smart non-specialist remembers.
+
+### Step 11 — Resume hygiene (file & header polish)
+
+Quick wins that cost no real estate:
+
+- [ ] **Format**: PDF only. No `.docx`. No Google Docs share link.
+- [ ] **Filename**: `FirstName_LastName_CompanyName_Resume.pdf` (or `..._Role_Resume.pdf` if applying to multiple roles at the same firm).
+- [ ] **Header order** (top of page, centered or left-aligned): Name (large) → email → phone (only if local) → LinkedIn → GitHub → personal site (if it adds signal). Drop city/state unless it's the same metro as the target firm.
+- [ ] **Email**: `firstname.lastname@gmail.com` or `firstname@university.edu`. No Yahoo / Hotmail / AOL. No `firstname123@…`.
+- [ ] **LinkedIn URL**: Custom slug (e.g., `linkedin.com/in/firstname-lastname`), not the default `…/in/firstname-lastname-3a72b81/`.
+- [ ] **GitHub URL**: Include even if the repo list is sparse — having one signals version-control awareness. Pin 2–3 repos with READMEs to the profile.
+- [ ] **Hyperlinks**: Name, paper titles, GitHub, LinkedIn — make them clickable in the PDF.
+- [ ] **Consistent date format**: `Sep 2024 -- Jun 2025` or `09/2024 -- 06/2025`, not mixed.
+- [ ] **Consistent tense**: past tense for past roles, present tense (or `-ing` participles) for current.
+- [ ] **No Word smart-quotes / em-dashes inconsistency**: pick one style and apply throughout.
+
+### Step 12 — Action Plan output
 
 Final deliverable:
 
